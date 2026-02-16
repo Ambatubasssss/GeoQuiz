@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">GeoQuiz</string>
+    <string name="question1">The United States has 50 states.</string>
+    <string name="question2">The capital of the United States is New York City.</string>
+    <string name="question3">Alaska is the largest U.S. state by area.</string>
+    <string name="question4">The Grand Canyon is located in Arizona.</string>
+    <string name="question5">The Mississippi River flows into the Pacific Ocean.</string>
+    <string name="true_button">True</string>
+    <string name="false_button">False</string>
+    <string name="cheat_button">Cheat</string>
+    <string name="correct_toast">Correct!</string>
+    <string name="incorrect_toast">Incorrect!</string>
+</resources>
